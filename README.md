@@ -5,7 +5,7 @@
 ## Overview
 Engineered and programmed an autonomous mobile robot based on Arduino to complete a five-stage obstacle course without human intervention. Integrated multi-sensor fusion utilizing three ultrasonic distance sensors (HC-SR04), dual LDR light sensors, a servo-mounted scanning sensor, and a 3-axis accelerometer (ADXL335). Overcame real-world hardware noise, motor drift, and Arduino hardware-timer conflicts by implementing an Exponential Moving Average (EMA) digital filter ($\alpha = 0.35$), deadband thresholds, initial motor bias calibration, and a custom bit-banged PWM servo driver (`servoPulseUS`).
 ## Demo Video
-* **[Watch the Autonomous Robot Completing the 5-Stage Obstacle Course (Google Drive)]([https://drive.google.com/drive/folders/1uK4JA1wS76w67CNREq8uAYqMKrVveqYw])**
+* **[Watch the Autonomous Robot Completing the 5-Stage Obstacle Course (Google Drive)](https://drive.google.com/drive/folders/1uK4JA1wS76w67CNREq8uAYqMKrVveqYw)**
 
 ## Control Architecture & Course Stages
 | Stage / Module | Sensors & Actuators | Control Strategy & Implementation Details |
